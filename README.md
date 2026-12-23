@@ -6,7 +6,6 @@ I build web applications, backend systems, and data-driven solutions with a focu
 
 I work primarily with **JavaScript, TypeScript, React, Next.js, Node.js, Express, SQL, and modern backend services**. I'm also exploring **Data Analytics, AI/ML, system design, and scalable application development**.
 
-🎓 B.E. Electronics & Computer Science Engineering — Thakur College of Engineering & Technology  
 📍 Mumbai, India
 
 ---
@@ -55,7 +54,37 @@ I work primarily with **JavaScript, TypeScript, React, Next.js, Node.js, Express
 
 ## Featured Projects
 
-### 1. DocuMind AI — AI-Powered Document Intelligence
+### 1. FinPilot — AI-Powered Personal Finance OS
+
+An AI-powered personal finance management platform designed to help users understand, organize, and manage their finances through intelligent automation and data-driven insights.
+
+FinPilot brings bank accounts, credit cards, transactions, budgets, financial analytics, and AI-powered assistance together in one unified platform.
+
+**Highlights**
+
+- Secure user authentication and account management
+- Bank account and credit card management
+- Financial data ingestion through CSV, PDF, UPI, and SMS sources
+- Automated transaction categorization
+- Budget tracking and spending analysis
+- Recurring transaction detection
+- Interactive financial dashboard and analytics
+- AI-powered financial assistant using Gemini API
+- Retrieval-Augmented Generation (RAG) for contextual financial insights
+- Spending forecasts and financial planning
+- Shared wallets and demo mode
+- PostgreSQL database with pgvector integration
+- Modular backend architecture with asynchronous processing
+
+**Tech Stack:** Next.js · TypeScript · React · Tailwind CSS · Python · FastAPI · PostgreSQL · pgvector · Redis · SQLAlchemy · Gemini API
+
+**Architecture:** Modular Monolith with Asynchronous Workers
+
+**Links:** [Live Website](https://finpilot-web-o29o.onrender.com)
+
+---
+
+### 2. DocuMind AI — AI-Powered Document Intelligence
 
 A full-stack AI application that transforms uploaded PDF documents into searchable knowledge, enabling users to retrieve relevant information and receive AI-generated answers with source references.
 
@@ -78,7 +107,7 @@ A full-stack AI application that transforms uploaded PDF documents into searchab
 
 ---
 
-### 2. Digital Heroes — Full Stack Application
+### 3. Digital Heroes — Full Stack Application
 
 A subscription-driven platform combining **golf performance tracking, charity contributions, and monthly prize draws**.
 
@@ -101,24 +130,6 @@ Built as part of an assignment provided by **Digital Heroes**.
 **Tech Stack:** Next.js · React · TypeScript · Supabase · Stripe · Resend · Vercel
 
 **Links:** [Live Application](https://digital-heroes-project-muv.vercel.app/) · [Source Code](https://github.com/nirbhayyyy18/digital-heroes-project)
-
----
-
-### 3. OpsPilot — Full Stack Task Management Platform
-
-A full-stack application project focused on task management, API development, and database integration.
-
-**Highlights**
-
-- Next.js frontend with reusable UI components
-- Express.js backend API
-- PostgreSQL database integration
-- Prisma ORM setup
-- API testing with automated tests
-
-**Tech Stack:** Next.js · TypeScript · Tailwind CSS · Node.js · Express · PostgreSQL · Prisma · Vitest
-
-**Source Code:** [GitHub Repository](https://github.com/nirbhayyyy18/opspilot)
 
 ---
 
